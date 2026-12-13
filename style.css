@@ -1,8 +1,3 @@
-/* VOICE: quiet, attentive, a little playful — a field recorder that reads.
-   IDEA: the page is a listening instrument; its text is poured into the objects that make the sounds.
-   PICTURE: tall object strips; the open one shows its text poured into the object's silhouette.
-   COLOUR and TYPE: paper, ink, signal vermilion, lavender; Michroma + Plex Mono + Instrument Serif.
-   LAYOUT: index = filters + object strips; sequencer.html = found-object sequencer. */
 :root{color-scheme:light dark;
 --bg:light-dark(#F2F1EC,#0F0F0E);--ink:light-dark(#121212,#EDEBE4);--sig:light-dark(#FF4A1C,#FF5A2E);
 --lav:light-dark(#B7A4FF,#9C86FF);--grey:light-dark(#D6D4CC,#2A2926);--mute:light-dark(#5C5B57,#A3A19A);
